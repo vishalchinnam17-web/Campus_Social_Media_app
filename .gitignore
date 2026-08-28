@@ -1,0 +1,14 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables - KEEP SECRET
+.env
+
+# Build files
+dist/
+
+# Logs
+*.log
+
+# Optional editor files
+.vscode/
